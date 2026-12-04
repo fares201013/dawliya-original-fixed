@@ -63,7 +63,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: "onion-yellow",
-    img: "/products/cat-vegetables.jpg",
+    img: "/products/onion-yellow.jpg",
     category: "vegetables",
     name: { fr: "Oignon jaune", en: "Yellow Onion", ar: "بصل أصفر" },
     desc: { fr: "Calibre 60-80, sec, longue conservation.", en: "Size 60-80, dry, long shelf life.", ar: "حجم 60-80، جاف." },
@@ -87,7 +87,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: "olive-oil",
-    img: "/products/cat-groceries.jpg",
+    img: "/products/olive-oil.jpg",
     category: "groceries",
     name: { fr: "Huile d'olive extra vierge", en: "Extra Virgin Olive Oil", ar: "زيت زيتون بكر ممتاز" },
     desc: { fr: "Bouteille verre 500 ml / 1 L, première pression à froid.", en: "Glass 500 ml / 1 L, first cold-press.", ar: "زجاجة 500 مل / 1 لتر." },
