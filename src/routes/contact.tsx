@@ -19,10 +19,11 @@ function Contact() {
   const { t } = useTranslation();
   const [form, setForm] = useState({ name: "", company: "", country: "", message: "" });
 
+  const body = `${form.name}${form.company ? ` (${form.company})` : ""}\n${form.country}\n\n${form.message}`.trim();
+
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     const subject = `${t("common.request_quote")} — ${form.company || form.name}`;
-    const body = `${form.name}${form.company ? ` (${form.company})` : ""}\n${form.country}\n\n${form.message}`;
     window.location.href = `mailto:${SITE.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
   };
 
@@ -78,7 +79,7 @@ function Contact() {
           </button>
           <p className="text-center text-xs text-muted-foreground">{t("contact.form_hint")}</p>
           <p className="text-center text-xs text-muted-foreground">
-            {t("contact.or")} <a href={waLink("Hello")} target="_blank" rel="noopener" className="text-emerald-deep underline">{t("common.whatsapp")}</a>
+            {t("contact.or")} <a href={waLink(body || t("cta_band.button"))} target="_blank" rel="noopener" className="text-emerald-deep underline">{t("common.whatsapp")}</a>
           </p>
         </form>
       </section>
